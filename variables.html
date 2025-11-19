@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+
+    <style>
+        :root{
+            --primary-color: blue;
+            --secondary-color: red;
+            --font-size: 14px;
+        }
+        h2{
+            color: var(--primary-color);
+        }
+        h5{
+            background-color: var(--secondary-color);
+        }
+        .box{
+            border: 2px solid var(--primary-color);
+            padding: 10px;
+            width: calc(100% - 300px);
+        }
+
+        .box p{
+            color: var(--primary-color);
+            font-size: var(--font-size);
+        }
+        .container{
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 200px calc(100% - 200px - 20px);
+            grid-template-rows: 500px;
+        }
+        .sidebar{
+            background-color: silver;
+        }
+        .content{
+            background-color: lightblue;
+        }
+        
+    </style>
+</head>
+<body>
+    <h2>My custom properties</h2>
+    <h5>Commonly use as CSS variables</h5>
+
+    <div class="box">
+        <h3>Doing something</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde rem dolor eius, nobis fugiat corrupti et quis magnam praesentium ex culpa magni odit, repudiandae ut? Id voluptates ea quos nam?</p>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">SideBar</div>
+            
+        <div class="content">Main Content</div>
+       
+    </div>
+</body>
+</html>
